@@ -1,0 +1,1682 @@
+{
+ "menuVersion": "template-3",
+ "sourceUpdatedAt": "2026-12-31",
+ "generatedAt": "2026-12-31",
+ "note": "便當店（範本、待定版）菜單 15 項，參考價、待定版",
+ "shopName": "便當店（範本、待定版）",
+ "items": [
+  {
+   "id": "M001",
+   "storeItemId": "m001",
+   "gasId": "chicken-leg",
+   "category": "主菜便當",
+   "name": "炸雞腿便當",
+   "rawName": "炸雞腿便當",
+   "basePrice": 110,
+   "price": 110,
+   "image": "m001.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M002",
+   "storeItemId": "m002",
+   "gasId": "pork-chop",
+   "category": "主菜便當",
+   "name": "炸排骨便當",
+   "rawName": "炸排骨便當",
+   "basePrice": 110,
+   "price": 110,
+   "image": "m002.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M003",
+   "storeItemId": "m003",
+   "gasId": "braised-pork",
+   "category": "主菜便當",
+   "name": "控肉便當",
+   "rawName": "控肉便當",
+   "basePrice": 115,
+   "price": 115,
+   "image": "m003.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M004",
+   "storeItemId": "m004",
+   "gasId": "fish",
+   "category": "主菜便當",
+   "name": "鯖魚便當",
+   "rawName": "鯖魚便當",
+   "basePrice": 120,
+   "price": 120,
+   "image": "m004.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M005",
+   "storeItemId": "m005",
+   "gasId": "chicken-pork",
+   "category": "雙拼",
+   "name": "雞腿排骨雙拼",
+   "rawName": "雞腿排骨雙拼",
+   "basePrice": 145,
+   "price": 145,
+   "image": "m005.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M006",
+   "storeItemId": "m006",
+   "gasId": "pork-fish",
+   "category": "雙拼",
+   "name": "排骨鯖魚雙拼",
+   "rawName": "排骨鯖魚雙拼",
+   "basePrice": 150,
+   "price": 150,
+   "image": "m006.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M007",
+   "storeItemId": "m007",
+   "gasId": "veg-box",
+   "category": "素食",
+   "name": "素食便當",
+   "rawName": "素食便當",
+   "basePrice": 95,
+   "price": 95,
+   "image": "m007.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M008",
+   "storeItemId": "m008",
+   "gasId": "mushroom",
+   "category": "素食",
+   "name": "香菇素排便當",
+   "rawName": "香菇素排便當",
+   "basePrice": 105,
+   "price": 105,
+   "image": "m008.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M009",
+   "storeItemId": "m009",
+   "gasId": "miso",
+   "category": "湯品",
+   "name": "味噌湯",
+   "rawName": "味噌湯",
+   "basePrice": 30,
+   "price": 30,
+   "image": "m009.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M010",
+   "storeItemId": "m010",
+   "gasId": "seaweed",
+   "category": "湯品",
+   "name": "紫菜蛋花湯",
+   "rawName": "紫菜蛋花湯",
+   "basePrice": 35,
+   "price": 35,
+   "image": "m010.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M011",
+   "storeItemId": "m011",
+   "gasId": "egg",
+   "category": "小菜",
+   "name": "滷蛋",
+   "rawName": "滷蛋",
+   "basePrice": 15,
+   "price": 15,
+   "image": "m011.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M012",
+   "storeItemId": "m012",
+   "gasId": "tofu",
+   "category": "小菜",
+   "name": "涼拌豆腐",
+   "rawName": "涼拌豆腐",
+   "basePrice": 25,
+   "price": 25,
+   "image": "m012.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M013",
+   "storeItemId": "m013",
+   "gasId": "greens",
+   "category": "小菜",
+   "name": "燙青菜",
+   "rawName": "燙青菜",
+   "basePrice": 40,
+   "price": 40,
+   "image": "m013.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M014",
+   "storeItemId": "m014",
+   "gasId": "black-tea",
+   "category": "飲料",
+   "name": "紅茶",
+   "rawName": "紅茶",
+   "basePrice": 25,
+   "price": 25,
+   "image": "m014.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "M015",
+   "storeItemId": "m015",
+   "gasId": "winter-melon",
+   "category": "飲料",
+   "name": "冬瓜茶",
+   "rawName": "冬瓜茶",
+   "basePrice": 25,
+   "price": 25,
+   "image": "m015.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "飯量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "normal",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "less",
+       "name": "少飯",
+       "rawName": "少飯",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "extra",
+       "name": "加飯",
+       "rawName": "加飯",
+       "price": 10,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "辣度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "none",
+       "name": "不辣",
+       "rawName": "不辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "mild",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "medium",
+       "name": "中辣",
+       "rawName": "中辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "hot",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "配菜",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "seasonal",
+       "name": "時蔬",
+       "rawName": "時蔬",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "egg-side",
+       "name": "滷蛋配菜",
+       "rawName": "滷蛋配菜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "pickles",
+       "name": "醃蘿蔔",
+       "rawName": "醃蘿蔔",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ],
+   "active": true
+  }
+ ],
+ "addons": [
+  {
+   "id": "A001",
+   "storeAddonId": "addon-1",
+   "name": "加蛋",
+   "price": 15,
+   "category": "加購",
+   "active": true,
+   "image": "./images/addon-01.jpg",
+   "allergens": [],
+   "soldOut": false,
+   "img": "./images/addon-01.jpg"
+  },
+  {
+   "id": "A002",
+   "storeAddonId": "addon-2",
+   "name": "加飯",
+   "price": 10,
+   "category": "加購",
+   "active": true,
+   "image": "./images/addon-02.jpg",
+   "allergens": [],
+   "soldOut": false,
+   "img": "./images/addon-02.jpg"
+  },
+  {
+   "id": "A003",
+   "storeAddonId": "addon-3",
+   "name": "加主菜",
+   "price": 40,
+   "category": "加購",
+   "active": true,
+   "image": "./images/addon-03.jpg",
+   "allergens": [],
+   "soldOut": false,
+   "img": "./images/addon-03.jpg"
+  }
+ ]
+}

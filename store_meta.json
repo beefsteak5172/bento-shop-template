@@ -1,0 +1,46 @@
+{
+ "shopName": "便當店（範本、待定版）",
+ "englishName": "BENTO TEMPLATE",
+ "slogan": "熱騰騰家常便當，飯量辣度自己選。",
+ "intro": "熱騰騰家常便當（範本、待定版），價格參考價。",
+ "hours": "待定版",
+ "closedDays": "待定版",
+ "address": "待提供",
+ "phone": "待提供",
+ "mapUrl": "待提供",
+ "area": "待提供",
+ "city": "待提供",
+ "orderTypes": [
+  "外帶",
+  "內用",
+  "自取"
+ ],
+ "delivery": false,
+ "payment": [
+  "現金",
+  "轉帳"
+ ],
+ "transferAccount": "待提供",
+ "paperWidth": "80mm",
+ "colors": {
+  "bg": "#FBF3E4",
+  "primary": "#8B1E1E",
+  "accent": "#D97706"
+ },
+ "tables": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6"
+ ],
+ "lastOrderTime": "待定版",
+ "invoice": "關閉（統編待提供，不開發票）",
+ "tax": "參考價、待定版",
+ "taxId": "待提供",
+ "ports": {
+  "print": 8875,
+  "boards": 9009
+ }
+}
