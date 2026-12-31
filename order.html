@@ -15,7 +15,7 @@ a.btn{display:inline-block;background:#fff;color:#92400e;padding:9px 14px;border
 .small{color:#78716c;font-size:13px}
 </style></head>
 <body>
-<header><span class="badge">範本、待定版</span><h1>便當店點餐</h1><div id="mode"></div></header>
+<header><span class="badge">範本、待定版</span><h1>便當店點餐</h1><div id="mode"></div><p><a class="btn" href="https://liff.line.me/2013503484-lnsI9Yrw">開始點餐 →</a> <a class="btn" href="https://line.me/R/ti/p/@629poimz">加入好友 @629poimz</a></p><p class="small">訪客點餐（不用加好友也能點）：直接在下方選餐送出</p></header>
 <main>
 <section class="card"><label>用餐方式
 <select id="table"><option value="takeout">外帶／訪客點餐</option></select></label>
@@ -63,7 +63,7 @@ function renderCart(){
   document.getElementById('cart').innerHTML=cart.length?cart.map((it,i)=>`<div>${i+1}. ${it.name} NT$ ${it.price+it.optionsPrice}</div>`).join(''):'尚未加入品項';
   document.getElementById('total').textContent=cart.reduce((s,it)=>s+it.price+it.optionsPrice,0);
 }
-const WORKER_URL='https://bento-proxy.tobehonesttw.workers.dev/';
+const LIFF_ID='2013503484-lnsI9Yrw';const OA_URL='https://line.me/R/ti/p/@629poimz';const WORKER_URL='https://bento-proxy.tobehonesttw.workers.dev/';
 document.getElementById('submit').onclick=async()=>{
   if(!cart.length){document.getElementById('result').textContent='請先加入品項。';return;}
   const payload={action:'order',clientRequestId:(crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2)),table:document.getElementById('table').value,items:cart.map(it=>({id:it.id,qty:1})),note:document.getElementById('note').value.trim()};

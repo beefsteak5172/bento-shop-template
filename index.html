@@ -16,7 +16,7 @@ a.btn{display:inline-block;background:#fff;color:#92400e;padding:9px 14px;border
 </style></head>
 <body>
 <header><span class="badge">範本、待定版</span><h1 id="shop">便當店</h1>
-<div id="slogan"></div><a class="btn" href="order.html">線上點餐（範本）</a></header>
+<div id="slogan"></div><p><a class="btn" href="https://liff.line.me/2013503484-lnsI9Yrw">開始點餐 →</a> <a class="btn" href="order.html?guest=1">訪客點餐（不用加好友也能點）</a> <a class="btn" href="https://line.me/R/ti/p/@629poimz">加入好友 @629poimz</a></p></header>
 <main>
 <section class="card"><h2>營業資訊</h2>
 <p>營業時間：<span id="hours">待定版</span></p>
@@ -24,6 +24,7 @@ a.btn{display:inline-block;background:#fff;color:#92400e;padding:9px 14px;border
 <p class="small">地址、電話尚未提供，範本不放假資料。</p></section>
 <section class="card"><h2>即時菜單（範本）</h2><p class="small">價格全部為參考價、待定版；照片為範本圖（Pexels 授權真照片），正式營業前換店家實拍。</p><div id="menu"></div></section>
 </main><script>
+const LIFF_ID='2013503484-lnsI9Yrw';const OA_URL='https://line.me/R/ti/p/@629poimz';
 async function loadMenu(path){
   const r = await fetch(path); if(!r.ok) throw new Error('menu_config.json 讀取失敗');
   return await r.json();
