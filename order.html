@@ -19,7 +19,7 @@ a.btn{display:inline-block;background:#fff;color:#92400e;padding:9px 14px;border
 <main>
 <section class="card"><label>用餐方式
 <select id="table"><option value="takeout">外帶／訪客點餐</option></select></label>
-<p class="small">桌號範本 A1–A6，可改。雲端送單尚未串接，送出只會產生本機範本取餐號，不可當正式訂單。</p></section>
+<p class="small">桌號範本 A1–A6，可改。雲端送單已串接，送出後請記下驗證碼。</p></section>
 <section class="card"><h2>選項（範本）</h2><div id="options"></div></section>
 <section class="card"><h2>菜單</h2><div id="menu"></div></section>
 <section class="card"><h2>購物車</h2><div id="cart">尚未加入品項</div>
@@ -63,7 +63,7 @@ function renderCart(){
   document.getElementById('cart').innerHTML=cart.length?cart.map((it,i)=>`<div>${i+1}. ${it.name} NT$ ${it.price+it.optionsPrice}</div>`).join(''):'尚未加入品項';
   document.getElementById('total').textContent=cart.reduce((s,it)=>s+it.price+it.optionsPrice,0);
 }
-const WORKER_URL='REPLACE_WITH_WORKER_URL';
+const WORKER_URL='https://bento-proxy.tobehonesttw.workers.dev/';
 document.getElementById('submit').onclick=async()=>{
   if(!cart.length){document.getElementById('result').textContent='請先加入品項。';return;}
   const payload={action:'order',clientRequestId:(crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2)),table:document.getElementById('table').value,items:cart.map(it=>({id:it.id,qty:1})),note:document.getElementById('note').value.trim()};
