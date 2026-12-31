@@ -1,0 +1,275 @@
+{
+  "version": "template-3",
+  "status": "範本、待定版",
+  "shop": {
+    "name": "便當店（範本、待定版）",
+    "slogan": "熱騰騰的家常便當（範本標語、待定版）",
+    "themeColor": "#b45309",
+    "address": "",
+    "phone": "",
+    "businessHours": "待定版（可設定）",
+    "closedDays": "待定版（可設定）"
+  },
+  "priceNote": "全部為參考價、待定版",
+  "tables": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+  ],
+  "takeoutEnabled": true,
+  "guestOrderEnabled": true,
+  "payment": {
+    "onsite": true,
+    "bankTransferReport": true,
+    "bankAccount": ""
+  },
+  "invoice": {
+    "enabled": false,
+    "note": "未啟用／未測試"
+  },
+  "options": [
+    {
+      "id": "rice",
+      "name": "飯量",
+      "required": true,
+      "choices": [
+        {
+          "id": "normal",
+          "name": "正常",
+          "price": 0
+        },
+        {
+          "id": "less",
+          "name": "少飯",
+          "price": 0
+        },
+        {
+          "id": "extra",
+          "name": "加飯",
+          "price": 10,
+          "priceNote": "參考價、待定版"
+        }
+      ]
+    },
+    {
+      "id": "spicy",
+      "name": "辣度",
+      "required": true,
+      "choices": [
+        {
+          "id": "none",
+          "name": "不辣",
+          "price": 0
+        },
+        {
+          "id": "mild",
+          "name": "小辣",
+          "price": 0
+        },
+        {
+          "id": "medium",
+          "name": "中辣",
+          "price": 0
+        },
+        {
+          "id": "hot",
+          "name": "大辣",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "name": "配菜",
+      "required": false,
+      "choices": [
+        {
+          "id": "seasonal",
+          "name": "時蔬（範本、待定版）",
+          "price": 0
+        },
+        {
+          "id": "egg-side",
+          "name": "滷蛋配菜",
+          "price": 0
+        },
+        {
+          "id": "pickles",
+          "name": "醃蘿蔔",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "addons",
+      "name": "加料",
+      "required": false,
+      "choices": [
+        {
+          "id": "egg",
+          "name": "加蛋",
+          "price": 15,
+          "priceNote": "參考價、待定版"
+        },
+        {
+          "id": "rice-add",
+          "name": "加飯",
+          "price": 10,
+          "priceNote": "參考價、待定版"
+        },
+        {
+          "id": "main-add",
+          "name": "加主菜",
+          "price": 40,
+          "priceNote": "參考價、待定版"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "main",
+      "name": "主菜便當",
+      "items": [
+        {
+          "id": "chicken-leg",
+          "name": "炸雞腿便當",
+          "price": 110,
+          "image": "images/chicken-leg.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        },
+        {
+          "id": "pork-chop",
+          "name": "炸排骨便當",
+          "price": 110,
+          "image": "images/pork-chop.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        },
+        {
+          "id": "braised-pork",
+          "name": "控肉便當",
+          "price": 115,
+          "image": "images/braised-pork.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        },
+        {
+          "id": "fish",
+          "name": "鯖魚便當",
+          "price": 120,
+          "image": "images/fish.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        }
+      ]
+    },
+    {
+      "id": "double",
+      "name": "雙拼",
+      "items": [
+        {
+          "id": "chicken-pork",
+          "name": "雞腿排骨雙拼",
+          "price": 145,
+          "image": "images/chicken-pork.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        },
+        {
+          "id": "pork-fish",
+          "name": "排骨鯖魚雙拼",
+          "price": 150,
+          "image": "images/pork-fish.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        }
+      ]
+    },
+    {
+      "id": "veg",
+      "name": "素食",
+      "items": [
+        {
+          "id": "veg-box",
+          "name": "素食便當",
+          "price": 95,
+          "image": "images/veg-box.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        },
+        {
+          "id": "mushroom",
+          "name": "香菇素排便當",
+          "price": 105,
+          "image": "images/mushroom.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "name": "湯品",
+      "items": [
+        {
+          "id": "miso",
+          "name": "味噌湯",
+          "price": 30,
+          "image": "images/miso.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        },
+        {
+          "id": "seaweed",
+          "name": "紫菜蛋花湯",
+          "price": 35,
+          "image": "images/seaweed.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "name": "小菜",
+      "items": [
+        {
+          "id": "egg",
+          "name": "滷蛋",
+          "price": 15,
+          "image": "images/egg.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        },
+        {
+          "id": "tofu",
+          "name": "涼拌豆腐",
+          "price": 25,
+          "image": "images/tofu.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        },
+        {
+          "id": "greens",
+          "name": "燙青菜",
+          "price": 40,
+          "image": "images/greens.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        }
+      ]
+    },
+    {
+      "id": "drink",
+      "name": "飲料",
+      "items": [
+        {
+          "id": "black-tea",
+          "name": "紅茶",
+          "price": 25,
+          "image": "images/black-tea.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        },
+        {
+          "id": "winter-melon",
+          "name": "冬瓜茶",
+          "price": 25,
+          "image": "images/winter-melon.jpg",
+          "imageStatus": "範本圖（Pexels授權真照片，正式營業前換店家實拍）"
+        }
+      ]
+    }
+  ]
+}

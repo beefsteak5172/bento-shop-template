@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>便當店點餐（範本、待定版）</title><style>
+:root{--brand:#b45309;--bg:#fff7ed;--ink:#292524}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Noto Sans TC',sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(135deg,#92400e,#f59e0b);color:#fff;padding:28px 20px}
+h1{margin:0 0 6px;font-size:30px}.badge{display:inline-block;background:#fff;color:#92400e;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
+main{max-width:960px;margin:0 auto;padding:18px}
+.card{background:#fff;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.item{border:1px solid #fed7aa;border-radius:12px;padding:12px}
+.photo{height:120px;overflow:hidden;padding:0;border-radius:10px;background:#ffedd5;display:flex;align-items:center;justify-content:center;color:#9a3412;font-size:14px;margin-bottom:8px}
+button{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:9px 14px;cursor:pointer}
+select,input{padding:8px;border:1px solid #d6d3d1;border-radius:8px}
+a.btn{display:inline-block;background:#fff;color:#92400e;padding:9px 14px;border-radius:10px;text-decoration:none;font-weight:700;margin-top:10px}
+.small{color:#78716c;font-size:13px}
+</style></head>
+<body>
+<header><span class="badge">範本、待定版</span><h1>便當店點餐</h1><div id="mode"></div></header>
+<main>
+<section class="card"><label>用餐方式
+<select id="table"><option value="takeout">外帶／訪客點餐</option></select></label>
+<p class="small">桌號範本 A1–A6，可改。雲端送單尚未串接，送出只會產生本機範本取餐號，不可當正式訂單。</p></section>
+<section class="card"><h2>選項（範本）</h2><div id="options"></div></section>
+<section class="card"><h2>菜單</h2><div id="menu"></div></section>
+<section class="card"><h2>購物車</h2><div id="cart">尚未加入品項</div>
+<p><b>合計：NT$ <span id="total">0</span></b> <span class="small">參考價、待定版</span></p>
+<p><label>匯款備註／備註 <input id="note" placeholder="匯款後五碼或備註（選填）" style="width:260px"></label></p>
+<button id="submit">送出訂單</button><p id="result"></p></section>
+</main><script>
+async function loadMenu(path){
+  const r = await fetch(path); if(!r.ok) throw new Error('menu_config.json 讀取失敗');
+  return await r.json();
+}
+function itemHtml(it){
+  return `<div class="item"><div class="photo"><img src="${it.image}" alt="${it.name}（範本圖）" style="width:100%;height:100%;object-fit:cover"></div>
+  <b>${it.name}</b><div>NT$ ${it.price} <span class="small">參考價、待定版</span></div></div>`;
+}
+
+let menuData=null, cart=[];
+const params=new URLSearchParams(location.search);
+loadMenu('menu_config.json').then(m=>{
+  menuData=m;
+  const sel=document.getElementById('table');
+  m.tables.forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent='內用 '+t;sel.appendChild(o);});
+  if(params.get('table') && m.tables.includes(params.get('table'))) sel.value=params.get('table');
+  document.getElementById('mode').textContent = sel.value==='takeout' ? '外帶／訪客點餐' : '內用桌號 '+sel.value;
+  sel.onchange=()=>document.getElementById('mode').textContent = sel.value==='takeout' ? '外帶／訪客點餐' : '內用桌號 '+sel.value;
+  document.getElementById('options').innerHTML=m.options.map(o=>
+    `<p><label>${o.name}${o.required?'（必選）':''}
+     <select data-option="${o.id}">${o.choices.map(c=>`<option value="${c.id}" data-price="${c.price}">${c.name}${c.price?` +NT$${c.price}（參考價）`:''}</option>`).join('')}</select></label></p>`).join('');
+  document.getElementById('menu').innerHTML=m.categories.map(c=>
+    `<h3>${c.name}</h3><div class="grid">${c.items.map(it=>
+      `<div class="item"><div class="photo"><img src="${it.image}" alt="${it.name}（範本圖）" style="width:100%;height:100%;object-fit:cover"></div><b>${it.name}</b>
+       <div>NT$ ${it.price} <span class="small">參考價、待定版</span></div>
+       <button onclick="addItem('${it.id}')">加入</button></div>`).join('')}</div>`).join('');
+});
+function optionTotal(){let s=0;document.querySelectorAll('[data-option]').forEach(sel=>{s+=Number(sel.selectedOptions[0].dataset.price||0);});return s;}
+function addItem(id){
+  const it=menuData.categories.flatMap(c=>c.items).find(x=>x.id===id);
+  cart.push({...it, optionsPrice:optionTotal()}); renderCart();
+}
+function renderCart(){
+  document.getElementById('cart').innerHTML=cart.length?cart.map((it,i)=>`<div>${i+1}. ${it.name} NT$ ${it.price+it.optionsPrice}</div>`).join(''):'尚未加入品項';
+  document.getElementById('total').textContent=cart.reduce((s,it)=>s+it.price+it.optionsPrice,0);
+}
+const WORKER_URL='REPLACE_WITH_WORKER_URL';
+document.getElementById('submit').onclick=async()=>{
+  if(!cart.length){document.getElementById('result').textContent='請先加入品項。';return;}
+  const payload={action:'order',clientRequestId:(crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2)),table:document.getElementById('table').value,items:cart.map(it=>({id:it.id,qty:1})),note:document.getElementById('note').value.trim()};
+  if(WORKER_URL.startsWith('REPLACE_')){const code=Math.random().toString(36).slice(2,8).toUpperCase();document.getElementById('result').textContent=`範本取餐號 ${code}（Worker 網址未換、未串雲端，不可當正式訂單）`;return;}
+  try{const r=await fetch(WORKER_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const j=await r.json();
+  document.getElementById('result').textContent=j.ok?`訂單已送出，取餐號 ${j.pickup||''} 驗證碼 ${j.verifyCode||''}`:'送單失敗，請洽店家。';}
+  catch(e){document.getElementById('result').textContent='送單失敗，請檢查網路後再試。';}
+};
+</script></body></html>
